@@ -6,7 +6,7 @@ An AI-asisted smart glasses for alzheimer's patients. To help Alzheimer's patien
 
 
 **Background**
-
+----
 Imagine waking up one day and looking at the person sitting across from you at breakfast, someone you have known for decades, and not being able to remember who they are. And imagine needing to take your daily medication, but feeling afraid because you might forget if you've already taken it or miss the right time completely. 
 This is the daily reality for millions of people living with Alzheimer’s disease. Memory loss takes away a person's independence, confidence, and peace of mind.
 That is why I built Alzheimer Lens, an AI-assisted smart glasses designed to help patients recognize people around them, remember important daily activities, and stay connected to their families whenever they need help. 
@@ -14,13 +14,54 @@ That is why I built Alzheimer Lens, an AI-assisted smart glasses designed to hel
 **How to use**
 
 ----
+1. power on your raspberry pi by plug it to the powerbank, wait for a moment (45 secs)
+2. 
 
 **How it works**
+----
 1. For facial recognition, it capture faces using camera in real time then the AI model detects, then compared it with registered faces in the database to identify familiar people. The system will show in the screen and tell them by speakers their name and status, for example Clara, daughter. 
 2. For activity reminders, when the scheduled time arrives, visual reminders show up in the micro OLED and audio reminders by the mini speaker
 3. For GPS and SOS, the system detects when the user is out from the area and send messages to their family. Also the user can also push the button to send SOS reminder to their family when they are lost or need help.
 4. the user can upload people faces and tasks to the database by website.
 
 **Repository structure**
+----
 
 
+**Build Instructions**
+----
+
+you need : 
+1. all the components in BOM
+2. Soldering iron
+3. solder
+4. sciscor
+5. electrical tape
+6. screwdriver
+7. double tape
+8. more...
+
+steps :
+1. 
+
+**PROJECT DESIGN BUILD**
+----
+**IRL Build**
+----
+photo
+photo
+photo
+files on assets
+
+**Schematic**
+----
+photo
+files on schematic
+
+**3D Models**
+photo
+photo
+files on cad
+
+**LLM Usage Disclosure**
+I used Gemini and ChatGPT to learn more about alzheimer, debug codes, and learn new things.
