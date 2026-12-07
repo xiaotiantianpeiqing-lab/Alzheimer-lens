@@ -28,7 +28,7 @@ That is why I built Alzheimer Lens, an AI-assisted smart glasses designed to hel
 
 **Schematic**
 ----
-photo
+<img width="1024" height="726" alt="1796644601413-36ed9d91-7721-46f3-a6fb-ab7830c075a2_1" src="https://github.com/user-attachments/assets/ef765866-5419-46c5-a525-204e53530133" />
 files on schematic
 
 **3D Models**
