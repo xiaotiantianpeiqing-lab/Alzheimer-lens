@@ -44,7 +44,15 @@ files on cad
 ----
 <img width="2360" height="1640" alt="image" src="https://github.com/user-attachments/assets/bf20db0a-2679-4a37-9770-e20b34b1ceea" />
 
+**libraries used**
+----
+1. adafruit-blinka
+2. adafruit-circuitpython-ssd1306
+3. pyserial
+4. picamera2
+5. pygame
+
 
 **LLM Usage Disclosure**
 ----
-I used Gemini and ChatGPT to learn more about alzheimer, debug codes, and learn new things.
+I used Gemini and ChatGPT to learn more about alzheimer, debug codes, and learn new things. 3D reference models used in CAD were sourced from other creators in GrabCad community.
