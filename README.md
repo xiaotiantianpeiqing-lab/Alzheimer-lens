@@ -38,6 +38,9 @@ files on schematic
 <img width="349" height="377" alt="image" src="https://github.com/user-attachments/assets/fc79bf97-2ec7-4b55-9850-325ef554ac63" />
 files on cad
 
+**Pinout diagram**
+----
+
 **LLM Usage Disclosure**
 ----
 I used Gemini and ChatGPT to learn more about alzheimer, debug codes, and learn new things.
