@@ -38,7 +38,7 @@ files on schematic
 <img width="532" height="368" alt="image" src="https://github.com/user-attachments/assets/00efc254-7dbc-4eb2-b8f4-b7fec45869d4" />
 <img width="349" height="377" alt="image" src="https://github.com/user-attachments/assets/fc79bf97-2ec7-4b55-9850-325ef554ac63" />
 
-files on cad
+files on CAD
 
 **Pinout diagram**
 ----
