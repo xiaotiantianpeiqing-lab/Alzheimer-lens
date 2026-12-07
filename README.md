@@ -40,6 +40,8 @@ files on cad
 
 **Pinout diagram**
 ----
+<img width="2360" height="1640" alt="image" src="https://github.com/user-attachments/assets/bf20db0a-2679-4a37-9770-e20b34b1ceea" />
+
 
 **LLM Usage Disclosure**
 ----
