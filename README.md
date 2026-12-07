@@ -44,7 +44,7 @@ files on cad
 ----
 <img width="2360" height="1640" alt="image" src="https://github.com/user-attachments/assets/bf20db0a-2679-4a37-9770-e20b34b1ceea" />
 
-**libraries used**
+**Libraries used**
 ----
 1. adafruit-blinka
 2. adafruit-circuitpython-ssd1306
