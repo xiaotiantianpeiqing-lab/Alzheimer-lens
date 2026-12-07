@@ -52,6 +52,9 @@ files on CAD
 4. picamera2
 5. pygame
 
+**OnShape Overall Assembly**
+----
+https://cad.onshape.com/documents/2eea6323ba4ee97a29db2759/w/b62227c49f91aa891918e975/e/366098fb6668be6272b26eab?renderMode=0&uiState=6b16b3c357731593a4096830
 
 **LLM Usage Disclosure**
 ----
