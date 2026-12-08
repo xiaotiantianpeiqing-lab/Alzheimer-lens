@@ -41,7 +41,7 @@ files on schematic
 files on CAD
 
 **IRL Build**
-———-
+
 <img width="4284" height="5712" alt="IMG_3694" src="https://github.com/user-attachments/assets/d257516b-af7f-4ccd-90a1-cee314f19eb7" />
 
 (i have buy the parts and assemble it, but it is still going through debugging, so i only submit design submission)
