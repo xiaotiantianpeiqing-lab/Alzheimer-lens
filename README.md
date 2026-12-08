@@ -40,6 +40,12 @@ files on schematic
 
 files on CAD
 
+**IRL Build**
+———-
+<img width="4284" height="5712" alt="IMG_3694" src="https://github.com/user-attachments/assets/d257516b-af7f-4ccd-90a1-cee314f19eb7" />
+
+(i have buy the parts and assemble it, but it is still going through debugging, so i only submit design submission)
+
 **Pinout diagram**
 ----
 <img width="2360" height="1640" alt="image" src="https://github.com/user-attachments/assets/bf20db0a-2679-4a37-9770-e20b34b1ceea" />
